@@ -1,0 +1,256 @@
+/* ==========================================================================
+   Noventura Technologies (NT) — Interactive Services & Architecture Explorer
+   ========================================================================== */
+
+.nt-svc-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(68px, 9vw, 114px) 0 clamp(48px, 6vw, 76px);
+  background: var(--bg-hero-grad);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.nt-svc-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(28px, 5vw, 60px);
+  align-items: center;
+}
+
+.nt-svc-hero-stage {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  pointer-events: none;
+}
+
+.nt-svc-hero-stage canvas {
+  width: 118%;
+  height: 118%;
+  max-width: none;
+}
+
+/* Interactive Architecture Explorer Shell */
+.nt-explorer-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 28px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-card);
+  align-items: stretch;
+}
+
+.nt-explorer-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nt-explorer-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nt-explorer-tab {
+  padding: 9px 15px;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-subtle);
+  border: 1px solid transparent;
+  transition: all 0.34s var(--ease-silk);
+}
+
+.nt-explorer-tab:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hairline);
+}
+
+.nt-explorer-tab.active {
+  background-color: var(--accent);
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.nt-explorer-detail {
+  padding: 22px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+}
+
+.nt-explorer-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.nt-explorer-title {
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.nt-explorer-desc {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+.nt-deliverables-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.nt-deliverable-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.nt-deliverable-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.nt-explorer-visual {
+  position: relative;
+  min-height: 330px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(160deg, #0A1822 0%, #0D232B 55%, #08121A 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nt-arch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.nt-arch-hud {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nt-arch-chip {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  color: #E2F8F5;
+  background-color: rgba(15, 118, 110, 0.28);
+  border: 1px solid rgba(45, 212, 191, 0.30);
+}
+
+.nt-arch-layers-bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nt-arch-layer-pill {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: rgba(226, 240, 246, 0.88);
+  padding: 5px 10px;
+  border-radius: 8px;
+  background-color: rgba(7, 16, 24, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+/* 4-Stage Delivery Process */
+.nt-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.nt-process-step {
+  padding: 26px 22px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.52s var(--ease-silk), box-shadow 0.52s var(--ease-silk), border-color 0.4s var(--ease-silk);
+}
+
+.nt-process-step:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.nt-process-num {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.nt-process-step h3 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.nt-process-step p {
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 960px) {
+  .nt-svc-hero-grid,
+  .nt-explorer-shell { grid-template-columns: 1fr; }
+  .nt-process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .nt-explorer-shell { padding: 18px; }
+  .nt-deliverables-list,
+  .nt-process-grid { grid-template-columns: 1fr; }
+}

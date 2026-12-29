@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr" data-root="./" data-page="services" data-site-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hizmetlerimiz — Noventura Technologies (NT)</title>
+  <meta name="description" content="Noventura Technologies (NT) hizmet alanları: Web Platformları, Mobil Sistemler, Özel Yazılım Mimarisi ve Erişilebilirlik Mühendisliği." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='monospace,sans-serif' font-weight='800' font-size='13.5' fill='%23FFFFFF' letter-spacing='-0.5'%3ENT%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/base.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/sections.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/services.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/accessibility.css?v=20261229-1" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('nt_site_theme');
+      if (savedTheme) document.documentElement.setAttribute('data-site-theme', savedTheme);
+      var raw = sessionStorage.getItem('nt_card_transition');
+      var hasUrlIntro = /[?&]intro=services(&|$)/.test(window.location.search);
+      var parsed = raw ? JSON.parse(raw) : null;
+      var hasStorageIntro = parsed && parsed.target === 'services' && (Date.now() - parsed.ts) < 12000;
+      if (hasUrlIntro || hasStorageIntro) {
+        document.documentElement.classList.add('has-page-intro');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="site-nav-mount"></div>
+
+  <main id="main-content">
+    <div id="page-intro-overlay" class="page-intro-overlay intro-roadmap" data-intro-page="services" aria-hidden="true">
+      <div class="page-intro-inner">
+        <span class="gg-badge" style="width:60px;height:60px;font-size:1.35rem;border-radius:16px;margin-bottom:16px" aria-hidden="true">NT</span>
+        <div class="intro-roadmap-eyebrow">Noventura Technologies &bull; NT</div>
+        <div class="intro-roadmap-title" data-i18n="navServices">Hizmetlerimiz</div>
+        <p class="intro-sub" data-i18n="svcHeroLead">Fikir aşamasından canlı yayına kadar temiz mimari, erişilebilir arayüzler ve sürdürülebilir mühendislik standartları.</p>
+      </div>
+      <div class="intro-scroll-cue" id="intro-scroll-cue">
+        <span data-i18n="introScrollCue">İncelemek için aşağı kaydırın</span>
+        <svg class="intro-scroll-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="page-reveal-body">
+      <section class="nt-svc-hero">
+        <div class="container">
+          <div class="nt-svc-hero-grid">
+            <div class="hero-enter">
+              <div class="eyebrow" data-i18n="svcHeroEyebrow">Noventura Technologies &bull; Hizmetlerimiz</div>
+              <h1 class="nt-hero-title" data-i18n="svcHeroTitle">Uçtan uca yazılım ve<br />teknoloji çözümleri.</h1>
+              <p class="nt-hero-lead" data-i18n="svcHeroLead">
+                Fikir aşamasından canlı yayına kadar temiz mimari, erişilebilir arayüzler ve sürdürülebilir mühendislik standartları.
+              </p>
+              <div class="nt-hero-actions">
+                <a href="#mimari-inceleyici" class="btn btn-primary" data-i18n="btnInspectArch">Mimariyi İncele</a>
+                <a href="./contact.html#destek" class="btn btn-secondary" data-i18n="btnProjectInquiry">Destek &amp; Proje Talebi Oluştur</a>
+              </div>
+            </div>
+            <div class="nt-svc-hero-stage" aria-hidden="true">
+              <canvas id="nt-services-canvas" data-nt-scene="services"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE ARCHITECTURE & SERVICES EXPLORER -->
+      <section class="section-pad" id="mimari-inceleyici">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="eyebrow" data-i18n="expEyebrow">Canlı Mimari İnceleyici</div>
+            <h2 class="section-title" data-i18n="expTitle">Hizmet katmanlarını etkileşimli keşfedin.</h2>
+            <p class="lead-copy" data-i18n="expLead">Aşağıdaki alanlardan birini seçerek teslimat kapsamını ve teknik mimari katmanlarını inceleyebilirsiniz.</p>
+          </div>
+
+          <div class="nt-explorer-shell reveal" id="nt-services-explorer">
+            <div class="nt-explorer-controls">
+              <div>
+                <div class="nt-explorer-tabs" role="tablist" aria-label="Hizmet alanları">
+                  <button type="button" class="nt-explorer-tab active" data-exp-domain="web" id="web" role="tab" aria-selected="true" data-i18n="expTabWeb">Web Platformları</button>
+                  <button type="button" class="nt-explorer-tab" data-exp-domain="mobile" id="mobile" role="tab" aria-selected="false" data-i18n="expTabMobile">Mobil Sistemler</button>
+                  <button type="button" class="nt-explorer-tab" data-exp-domain="systems" id="systems" role="tab" aria-selected="false" data-i18n="expTabSys">Özel Yazılım</button>
+                  <button type="button" class="nt-explorer-tab" data-exp-domain="ux-a11y" id="ux-a11y" role="tab" aria-selected="false" data-i18n="expTabUx">Erişilebilirlik &amp; UX</button>
+                </div>
+
+                <div class="nt-explorer-detail" style="margin-top:18px">
+                  <div class="nt-explorer-code" id="exp-code">NT-ARCH 01</div>
+                  <h3 class="nt-explorer-title" id="exp-title" data-i18n="svcWebTitle">Web Platformları &amp; Arayüz</h3>
+                  <p class="nt-explorer-desc" id="exp-desc" data-i18n="svcWebLong"></p>
+                  <div class="nt-deliverables-list" id="exp-deliverables"></div>
+                </div>
+              </div>
+
+              <div>
+                <a href="./contact.html#destek" class="btn btn-primary" data-i18n="btnProjectInquiry">Destek &amp; Proje Talebi Oluştur</a>
+              </div>
+            </div>
+
+            <div class="nt-explorer-visual">
+              <canvas class="nt-arch-canvas" id="nt-arch-canvas" aria-hidden="true"></canvas>
+              <div class="nt-arch-hud">
+                <span class="nt-arch-chip" id="exp-chip" data-i18n="expChipWeb">Web Mimarisi</span>
+                <span class="nt-arch-chip">NT &bull; 60 FPS</span>
+              </div>
+              <div class="nt-arch-layers-bar" id="exp-layers"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-STAGE PROCESS -->
+      <section class="section-pad-sm" id="calisma-sureci">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="eyebrow" data-i18n="procEyebrow">Çalışma Sürecimiz</div>
+            <h2 class="section-title" data-i18n="procTitle">Dört net aşamada teslimat.</h2>
+          </div>
+
+          <div class="nt-process-grid">
+            <article class="nt-process-step reveal">
+              <div class="nt-process-num">01</div>
+              <h3 data-i18n="proc1Title">Keşif &amp; Kapsam</h3>
+              <p data-i18n="proc1Desc">İhtiyaçlar, hedefler ve teknik gereksinimler sade ve şeffaf biçimde netleştirilir.</p>
+            </article>
+            <article class="nt-process-step reveal reveal-delay-1">
+              <div class="nt-process-num">02</div>
+              <h3 data-i18n="proc2Title">Mimari &amp; Tasarım</h3>
+              <p data-i18n="proc2Desc">Arayüz sistemi, bileşen mimarisi ve veri akışı gereksiz yükten arındırılarak kurgulanır.</p>
+            </article>
+            <article class="nt-process-step reveal reveal-delay-2">
+              <div class="nt-process-num">03</div>
+              <h3 data-i18n="proc3Title">Geliştirme &amp; Doğrulama</h3>
+              <p data-i18n="proc3Desc">Modüler kodlama, tarayıcı/cihaz testleri ve erişilebilirlik denetimleri eksiksiz yapılır.</p>
+            </article>
+            <article class="nt-process-step reveal reveal-delay-2">
+              <div class="nt-process-num">04</div>
+              <h3 data-i18n="proc4Title">Yayın &amp; Sürekli Güncelleme</h3>
+              <p data-i18n="proc4Desc">Canlı dağıtım, dokümantasyon teslimi ve düzenli iyileştirme döngüsü sağlanır.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/site-config.js?v=20261229-1"></script>
+  <script src="./js/i18n.js?v=20261229-1"></script>
+  <script src="./js/account.js?v=20261229-1"></script>
+  <script src="./js/search.js?v=20261229-1"></script>
+  <script src="./js/nav.js?v=20261229-1"></script>
+  <script src="./js/accessibility.js?v=20261229-1"></script>
+  <script src="./js/tech-scene3d.js?v=20261229-1"></script>
+  <script src="./js/services-explorer.js?v=20261229-1"></script>
+  <script src="./js/motion.js?v=20261229-1"></script>
+</body>
+</html>

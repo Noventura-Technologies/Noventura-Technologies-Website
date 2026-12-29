@@ -1,0 +1,557 @@
+/* ==========================================================================
+   Noventura Technologies (NT) — Architectural Corporate Sections
+   Distinct Swiss-Tech Editorial Hierarchy, Spacious Surfaces & Smooth Motion
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Executive Frameless 3D Hero
+   -------------------------------------------------------------------------- */
+.nt-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(72px, 10vw, 128px) 0 clamp(68px, 8vw, 112px);
+  background: var(--bg-hero-grad);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.nt-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(32px, 5vw, 68px);
+  align-items: center;
+}
+
+.nt-hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.nt-hero-title {
+  font-size: clamp(2.3rem, 4.8vw, 3.85rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.nt-hero-lead {
+  font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+  line-height: 1.64;
+  color: var(--text-secondary);
+  max-width: 540px;
+  margin-bottom: 32px;
+}
+
+.nt-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.nt-hero-meta-strip {
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  font-size: 0.82rem;
+  color: var(--text-tertiary);
+}
+
+.nt-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nt-meta-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Frameless 3D Architectural Glass Sculpture Canvas */
+.nt-hero-stage {
+  position: relative;
+  width: 100%;
+  min-height: 390px;
+  height: clamp(360px, 42vw, 480px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.nt-hero-canvas {
+  width: 124%;
+  height: 124%;
+  max-width: none;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   2. Core Services Showcase Grid (Home Page — Smooth Architectural Depth)
+   -------------------------------------------------------------------------- */
+.nt-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.nt-service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px 30px 28px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition:
+    transform 0.56s var(--ease-silk),
+    box-shadow 0.56s var(--ease-silk),
+    border-color 0.45s var(--ease-silk),
+    background-color 0.45s var(--ease-silk);
+}
+
+.nt-service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0%, transparent 72%);
+  opacity: 0.35;
+  transition: opacity 0.45s var(--ease-silk);
+}
+
+.nt-service-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.nt-service-card:hover::before {
+  opacity: 1;
+}
+
+.nt-svc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.nt-svc-index {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+}
+
+.nt-svc-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.4s var(--ease-silk), color 0.4s var(--ease-silk);
+}
+
+.nt-service-card:hover .nt-svc-icon {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.nt-svc-title {
+  font-size: 1.24rem;
+  font-weight: 650;
+  letter-spacing: -0.022em;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.nt-svc-desc {
+  font-size: 0.93rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.nt-svc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.nt-svc-tag {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.nt-svc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.nt-svc-arrow {
+  display: inline-block;
+  transition: transform 0.4s var(--ease-silk);
+}
+
+.nt-service-card:hover .nt-svc-arrow {
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   3. Engineering Pillars (3-Column Calm Cards)
+   -------------------------------------------------------------------------- */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pillar-card {
+  padding: 30px 28px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.56s var(--ease-silk), box-shadow 0.56s var(--ease-silk), border-color 0.45s var(--ease-silk);
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.pillar-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 14px;
+  letter-spacing: 0.08em;
+}
+
+.pillar-title {
+  font-size: 1.12rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 9px;
+}
+
+.pillar-desc {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   4. Roadmap Teaser Band (Home Page)
+   -------------------------------------------------------------------------- */
+.upcoming-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) auto;
+  gap: 28px;
+  align-items: center;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.56s var(--ease-silk), box-shadow 0.56s var(--ease-silk), border-color 0.45s var(--ease-silk);
+}
+
+.upcoming-band:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+/* --------------------------------------------------------------------------
+   5. Subpage Header, Roadmap, About & Help Sections
+   -------------------------------------------------------------------------- */
+.page-header {
+  padding: clamp(64px, 8vw, 100px) 0 clamp(36px, 5vw, 56px);
+  background: var(--bg-hero-grad);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.page-title {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.036em;
+  line-height: 1.09;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.roadmap-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.roadmap-subnav-link {
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 0.86rem;
+  font-weight: 600;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  color: var(--text-secondary);
+  transition: all 0.36s var(--ease-silk);
+}
+
+.roadmap-subnav-link:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.roadmap-card {
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.52s var(--ease-silk), box-shadow 0.52s var(--ease-silk), border-color 0.4s var(--ease-silk);
+}
+
+.roadmap-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.roadmap-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.roadmap-card h3 {
+  font-size: 1.12rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.roadmap-card p {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.about-empty-card {
+  padding: 36px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.about-slot {
+  padding: 24px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.about-slot h3 {
+  font-size: 1.02rem;
+  font-weight: 650;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.about-slot p {
+  font-size: 0.89rem;
+  line-height: 1.58;
+  color: var(--text-secondary);
+}
+
+/* Contact & Help Shared Cards */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 26px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.52s var(--ease-silk), box-shadow 0.52s var(--ease-silk), border-color 0.4s var(--ease-silk);
+}
+
+.contact-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.demo-note-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  overflow: hidden;
+  transition: border-color 0.35s var(--ease-silk);
+}
+
+.faq-item.open {
+  border-color: var(--border-strong);
+}
+
+.faq-q {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  text-align: start;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-q svg {
+  flex-shrink: 0;
+  color: var(--text-tertiary);
+  transition: transform 0.36s var(--ease-silk), color 0.36s var(--ease-silk);
+}
+
+.faq-item.open .faq-q svg {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.42s var(--ease-silk);
+}
+
+.faq-item.open .faq-a {
+  max-height: 400px;
+}
+
+.faq-a p {
+  padding: 0 24px 20px;
+  font-size: 0.92rem;
+  line-height: 1.66;
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .nt-hero-grid { grid-template-columns: 1fr; }
+  .nt-hero-stage { min-height: 290px; height: 310px; }
+  .nt-services-grid,
+  .pillars-grid,
+  .roadmap-grid,
+  .about-slots-grid,
+  .contact-grid { grid-template-columns: 1fr; }
+  .upcoming-band { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .nt-hero { padding: 48px 0 46px; }
+  .nt-hero-stage { min-height: 230px; height: 240px; }
+  .nt-service-card,
+  .pillar-card,
+  .roadmap-card { padding: 22px 20px; }
+}

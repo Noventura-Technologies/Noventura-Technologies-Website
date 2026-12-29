@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr" data-root="./" data-page="home" data-site-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noventura Technologies (NT) — Yazılım ve Teknoloji Çözümleri</title>
+  <meta name="description" content="Noventura Technologies (NT) resmi web sitesi. Modern web platformları, mobil sistemler, özel yazılım mimarisi ve erişilebilir dijital çözümler." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='monospace,sans-serif' font-weight='800' font-size='13.5' fill='%23FFFFFF' letter-spacing='-0.5'%3ENT%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/base.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/sections.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/accessibility.css?v=20261229-1" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('nt_site_theme');
+      if (savedTheme) document.documentElement.setAttribute('data-site-theme', savedTheme);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="site-nav-mount"></div>
+
+  <main id="main-content">
+    <!-- EXECUTIVE FRAMELESS 3D HERO -->
+    <section class="nt-hero">
+      <div class="container">
+        <div class="nt-hero-grid">
+          <div class="nt-hero-copy hero-enter">
+            <div class="eyebrow" data-i18n="heroEyebrow">Noventura Technologies &bull; NT</div>
+            <h1 class="nt-hero-title" data-i18n="heroTitle">Net mimari.<br />Sürdürülebilir teknoloji.</h1>
+            <p class="nt-hero-lead" data-i18n="heroLead">
+              Noventura Technologies; modern web platformları, mobil sistemler, özel yazılım mimarisi ve herkes için erişilebilir dijital ürünler geliştirir.
+            </p>
+            <div class="nt-hero-actions">
+              <a href="./services.html" class="btn btn-primary" data-card-transition="services" data-i18n="heroCtaExplore">Hizmetleri Keşfet</a>
+              <a href="./contact.html#destek" class="btn btn-secondary" data-i18n="heroCtaContact">İletişime Geç</a>
+            </div>
+            <div class="nt-hero-meta-strip">
+              <span class="nt-meta-item"><span class="nt-meta-code">01</span> <span data-i18n="heroMeta1">Web &amp; Mobil Sistemler</span></span>
+              <span class="nt-meta-item"><span class="nt-meta-code">02</span> <span data-i18n="heroMeta2">Erişilebilirlik &amp; 11 Dil</span></span>
+              <span class="nt-meta-item"><span class="nt-meta-code">03</span> <span data-i18n="heroMeta3">Reklamsız Sade Deneyim</span></span>
+            </div>
+          </div>
+
+          <div class="nt-hero-stage" aria-hidden="true">
+            <canvas class="nt-hero-canvas" id="nt-hero-canvas" data-nt-scene="hero"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE SERVICES SHOWCASE -->
+    <section class="section-pad" id="hizmetler">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="servicesEyebrow">Hizmet Alanlarımız</div>
+          <h2 class="section-title" data-i18n="servicesTitle">İhtiyaca özel, yüksek kaliteli mühendislik.</h2>
+          <p class="lead-copy" data-i18n="servicesLead">Her proje için yalın mimari, yüksek performans ve uzun ömürlü bakım kolaylığı.</p>
+        </div>
+
+        <div class="nt-services-grid">
+          <a href="./services.html#web" class="nt-service-card reveal" data-card-transition="services" id="home-svc-web">
+            <div>
+              <div class="nt-svc-top">
+                <span class="nt-svc-index">NT-01</span>
+                <span class="nt-svc-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg>
+                </span>
+              </div>
+              <h3 class="nt-svc-title" data-i18n="svcWebTitle">Web Platformları &amp; Arayüz</h3>
+              <p class="nt-svc-desc" data-i18n="svcWebDesc">Kurumsal web siteleri, etkileşimli web uygulamaları ve tasarım sistemleri.</p>
+              <div class="nt-svc-tags">
+                <span class="nt-svc-tag">Design System</span>
+                <span class="nt-svc-tag">Responsive UI</span>
+                <span class="nt-svc-tag">Performance</span>
+              </div>
+            </div>
+            <div class="nt-svc-footer">
+              <span data-i18n="btnInspectService">Hizmeti İncele</span>
+              <span class="nt-svc-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="./services.html#mobile" class="nt-service-card reveal reveal-delay-1" data-card-transition="services" id="home-svc-mobile">
+            <div>
+              <div class="nt-svc-top">
+                <span class="nt-svc-index">NT-02</span>
+                <span class="nt-svc-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                </span>
+              </div>
+              <h3 class="nt-svc-title" data-i18n="svcMobileTitle">Mobil Uygulama Sistemleri</h3>
+              <p class="nt-svc-desc" data-i18n="svcMobileDesc">Çevrimdışı dayanıklı, yüksek tepki hızlı iOS ve Android mobil çözümleri.</p>
+              <div class="nt-svc-tags">
+                <span class="nt-svc-tag">iOS &amp; Android</span>
+                <span class="nt-svc-tag">Offline-First</span>
+                <span class="nt-svc-tag">Native Bridge</span>
+              </div>
+            </div>
+            <div class="nt-svc-footer">
+              <span data-i18n="btnInspectService">Hizmeti İncele</span>
+              <span class="nt-svc-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="./services.html#systems" class="nt-service-card reveal" data-card-transition="services" id="home-svc-systems">
+            <div>
+              <div class="nt-svc-top">
+                <span class="nt-svc-index">NT-03</span>
+                <span class="nt-svc-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </span>
+              </div>
+              <h3 class="nt-svc-title" data-i18n="svcSysTitle">Özel Yazılım &amp; Mimari</h3>
+              <p class="nt-svc-desc" data-i18n="svcSysDesc">API tasarımı, veri akışı, bulut altyapı kurgusu ve sistem entegrasyonları.</p>
+              <div class="nt-svc-tags">
+                <span class="nt-svc-tag">Modular Core</span>
+                <span class="nt-svc-tag">API Architecture</span>
+                <span class="nt-svc-tag">Documentation</span>
+              </div>
+            </div>
+            <div class="nt-svc-footer">
+              <span data-i18n="btnInspectService">Hizmeti İncele</span>
+              <span class="nt-svc-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="./services.html#ux-a11y" class="nt-service-card reveal reveal-delay-1" data-card-transition="services" id="home-svc-ux">
+            <div>
+              <div class="nt-svc-top">
+                <span class="nt-svc-index">NT-04</span>
+                <span class="nt-svc-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="21"/></svg>
+                </span>
+              </div>
+              <h3 class="nt-svc-title" data-i18n="svcUxTitle">Erişilebilirlik &amp; UX Mühendisliği</h3>
+              <p class="nt-svc-desc" data-i18n="svcUxDesc">WCAG yüksek kontrast, motor/görme/işitme desteği ve çoklu dil (LTR/RTL) arayüzler.</p>
+              <div class="nt-svc-tags">
+                <span class="nt-svc-tag">WCAG AAA</span>
+                <span class="nt-svc-tag">11 Languages</span>
+                <span class="nt-svc-tag">Motor &amp; Vision</span>
+              </div>
+            </div>
+            <div class="nt-svc-footer">
+              <span data-i18n="btnInspectService">Hizmeti İncele</span>
+              <span class="nt-svc-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSROOM & SITE BRIEFING HUB (AD-FREE) -->
+    <section class="newsroom-section reveal" id="bilgilendirme" aria-label="Haberler ve Bilgilendirme">
+      <div data-newsroom-mount></div>
+    </section>
+
+    <!-- ENGINEERING APPROACH -->
+    <section class="section-pad-sm" id="yaklasim">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="pillarsEyebrow">Mühendislik Yaklaşımımız</div>
+          <h2 class="section-title" data-i18n="pillarsTitle">Gereksiz karmaşadan uzak, net ve güvenilir.</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-num">01</div>
+            <h3 class="pillar-title" data-i18n="pillar1Title">Yalın &amp; Hızlı Mimari</h3>
+            <p class="pillar-desc" data-i18n="pillar1Desc">Reklamsız, dikkat dağıtıcı unsurlardan arındırılmış ve her cihazda yüksek akıcılıkla çalışan sistemler.</p>
+          </article>
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-num">02</div>
+            <h3 class="pillar-title" data-i18n="pillar2Title">Kapsayıcı Erişilebilirlik</h3>
+            <p class="pillar-desc" data-i18n="pillar2Desc">Görme, işitme, motor fonksiyon ve çoklu dil gereksinimlerini baştan tasarımın merkezine alan mühendislik.</p>
+          </article>
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-num">03</div>
+            <h3 class="pillar-title" data-i18n="pillar3Title">Şeffaf &amp; Sürekli Gelişim</h3>
+            <p class="pillar-desc" data-i18n="pillar3Desc">Modüler yapı, net dokümantasyon ve geri bildirimlerle düzenli olarak güçlendirilen dijital ürünler.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP TEASER -->
+    <section class="section-pad-sm" id="siradaki-adimlar">
+      <div class="container">
+        <div class="upcoming-band reveal">
+          <div>
+            <div class="eyebrow" data-i18n="upcomingEyebrow">Sıradaki Adımlarımız</div>
+            <h2 class="section-title" style="margin-bottom:10px" data-i18n="upcomingTitle">Hizmetler ve platform geliştirmeleri için yol haritamız.</h2>
+            <p class="body-copy" data-i18n="upcomingDesc">
+              Noventura Technologies için planlanan hizmet genişlemeleri, web sitesi yenilikleri ve kurumsal teknoloji adımlarını ayrıntılı inceleyin.
+            </p>
+          </div>
+          <div>
+            <a href="./roadmap.html" class="btn btn-primary" data-card-transition="roadmap" data-i18n="btnExploreRoadmap">Yol Haritasını Gör</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/site-config.js?v=20261229-1"></script>
+  <script src="./js/i18n.js?v=20261229-1"></script>
+  <script src="./js/account.js?v=20261229-1"></script>
+  <script src="./js/search.js?v=20261229-1"></script>
+  <script src="./js/nav.js?v=20261229-1"></script>
+  <script src="./js/accessibility.js?v=20261229-1"></script>
+  <script src="./js/tech-scene3d.js?v=20261229-1"></script>
+  <script src="./js/newsroom.js?v=20261229-1"></script>
+  <script src="./js/motion.js?v=20261229-1"></script>
+</body>
+</html>

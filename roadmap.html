@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr" data-root="./" data-page="roadmap" data-site-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sıradaki Adımlarımız — Noventura Technologies (NT)</title>
+  <meta name="description" content="Noventura Technologies (NT) Sıradaki Adımlarımız: Hizmet Güncellemeleri, Site & Platform Geliştirmeleri ve Şirket Geleceği." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='monospace,sans-serif' font-weight='800' font-size='13.5' fill='%23FFFFFF' letter-spacing='-0.5'%3ENT%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/base.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/sections.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/accessibility.css?v=20261229-1" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('nt_site_theme');
+      if (savedTheme) document.documentElement.setAttribute('data-site-theme', savedTheme);
+      var raw = sessionStorage.getItem('nt_card_transition');
+      var hasUrlIntro = /[?&]intro=roadmap(&|$)/.test(window.location.search);
+      var parsed = raw ? JSON.parse(raw) : null;
+      var hasStorageIntro = parsed && parsed.target === 'roadmap' && (Date.now() - parsed.ts) < 12000;
+      if (hasUrlIntro || hasStorageIntro) {
+        document.documentElement.classList.add('has-page-intro');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="site-nav-mount"></div>
+
+  <main id="main-content">
+    <div id="page-intro-overlay" class="page-intro-overlay intro-roadmap" data-intro-page="roadmap" aria-hidden="true">
+      <div class="page-intro-inner">
+        <div class="intro-roadmap-eyebrow">Noventura Technologies &bull; NT</div>
+        <div class="intro-roadmap-title" data-i18n="navNextSteps">Sıradaki Adımlarımız</div>
+        <p class="intro-sub" data-i18n="roadmapLead">Noventura Technologies (NT) için planlanan hizmet güncellemeleri, site geliştirmeleri ve kurumsal hedefleri başlıklar hâlinde inceleyin.</p>
+      </div>
+      <div class="intro-scroll-cue" id="intro-scroll-cue">
+        <span data-i18n="introScrollCue">İncelemek için aşağı kaydırın</span>
+        <svg class="intro-scroll-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="page-reveal-body">
+      <section class="page-header">
+        <div class="container">
+          <div class="hero-enter">
+            <div class="eyebrow" data-i18n="roadmapEyebrow">Sıradaki Adımlarımız</div>
+            <h1 class="page-title" data-i18n="roadmapTitle">Hizmet, platform ve şirket yol haritamız.</h1>
+            <p class="lead-copy" data-i18n="roadmapLead">
+              Noventura Technologies (NT) için planlanan hizmet güncellemeleri, site geliştirmeleri ve kurumsal hedefleri başlıklar hâlinde inceleyin.
+            </p>
+            <nav class="roadmap-subnav" aria-label="Sıradaki Adımlarımız alt başlıkları">
+              <a href="#hizmet-guncellemeleri" class="roadmap-subnav-link" data-i18n="nsSubUpdates">Hizmet Güncellemeleri</a>
+              <a href="#site-gelistirmeleri" class="roadmap-subnav-link" data-i18n="nsSubSite">Site &amp; Platform Geliştirmeleri</a>
+              <a href="#sirket-gelecegi" class="roadmap-subnav-link" data-i18n="nsSubCompany">Şirket Geleceği</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01. HİZMET GÜNCELLEMELERİ -->
+      <section class="section-pad-sm" id="hizmet-guncellemeleri">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="eyebrow">01 &bull; <span data-i18n="navServices">Hizmetlerimiz</span></div>
+            <h2 class="section-title" data-i18n="nsSubUpdates">Hizmet Güncellemeleri</h2>
+            <p class="lead-copy" data-i18n="nsSubUpdatesDesc">Yeni yazılım modülleri, web &amp; mobil altyapı standartları ve mühendislik iyileştirmeleri.</p>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card reveal">
+              <span class="roadmap-tag" data-i18n="newsStatusPlanned">Planlanan</span>
+              <h3 data-i18n="rmUpd1Title">Genişletilmiş Hizmet Portföyü</h3>
+              <p data-i18n="rmUpd1Desc">Web, mobil ve özel yazılım alanlarında yeni modüler çözüm şablonları ve teknik vaka incelemeleri eklenecek.</p>
+            </article>
+            <article class="roadmap-card reveal reveal-delay-1">
+              <span class="roadmap-tag" data-i18n="newsStatusPlanned">Planlanan</span>
+              <h3 data-i18n="rmUpd2Title">Performans &amp; Güvenlik Standartları</h3>
+              <p data-i18n="rmUpd2Desc">Tüm platformlarda daha hızlı yükleme süreleri, otomatik kalite denetimleri ve modern güvenlik pratikleri.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. SİTE & PLATFORM GELİŞTİRMELERİ -->
+      <section class="section-pad-sm" id="site-gelistirmeleri">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="eyebrow">02 &bull; <span data-i18n="navHome">Platform</span></div>
+            <h2 class="section-title" data-i18n="nsSubSite">Site &amp; Platform Geliştirmeleri</h2>
+            <p class="lead-copy" data-i18n="nsSubSiteDesc">Noventura Technologies web sitesi için planlanan yeni araçlar, dokümantasyon ve arayüz yenilikleri.</p>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card reveal">
+              <span class="roadmap-tag" data-i18n="newsStatusPlanned">Planlanan</span>
+              <h3 data-i18n="rmSite1Title">Gelişmiş Destek &amp; İletişim Akışı</h3>
+              <p data-i18n="rmSite1Desc">İletişim ve Talepler Merkezi için gerçek zamanlı e-posta bildirim entegrasyonu ve dokümantasyon kütüphanesi.</p>
+            </article>
+            <article class="roadmap-card reveal reveal-delay-1">
+              <span class="roadmap-tag" data-i18n="newsStatusPlanned">Planlanan</span>
+              <h3 data-i18n="rmSite2Title">Kişiselleştirme &amp; Erişilebilirlik Genişlemesi</h3>
+              <p data-i18n="rmSite2Desc">Yeni kurumsal temalar, 11 dilde tam içerik kapsamı ve ek erişilebilirlik kısayolları.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. ŞİRKET GELECEĞİ -->
+      <section class="section-pad-sm" id="sirket-gelecegi">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="eyebrow">03 &bull; Noventura Technologies (NT)</div>
+            <h2 class="section-title" data-i18n="nsSubCompany">Şirket Geleceği</h2>
+            <p class="lead-copy" data-i18n="nsSubCompanyDesc">Noventura Technologies (NT) uzun vadeli kurumsal vizyonu ve yeni teknoloji alanları.</p>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card reveal">
+              <span class="roadmap-tag">Noventura Technologies</span>
+              <h3 data-i18n="rmFirm1Title">Noventura Technologies (NT) Altyapısı</h3>
+              <p data-i18n="rmFirm1Desc">Bağımsız projeler, yeni iş birlikleri ve uzun vadeli teknoloji yatırımları için ölçeklenebilir kurumsal yapı.</p>
+            </article>
+            <article class="roadmap-card reveal reveal-delay-1">
+              <span class="roadmap-tag">Noventura Technologies</span>
+              <h3 data-i18n="rmFirm2Title">Açık Teknik Dokümantasyon</h3>
+              <p data-i18n="rmFirm2Desc">Geliştiriciler ve iş ortakları için sade, erişilebilir rehberler ve şeffaf sürüm notları.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/site-config.js?v=20261229-1"></script>
+  <script src="./js/i18n.js?v=20261229-1"></script>
+  <script src="./js/account.js?v=20261229-1"></script>
+  <script src="./js/search.js?v=20261229-1"></script>
+  <script src="./js/nav.js?v=20261229-1"></script>
+  <script src="./js/accessibility.js?v=20261229-1"></script>
+  <script src="./js/motion.js?v=20261229-1"></script>
+</body>
+</html>
