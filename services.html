@@ -9,22 +9,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/tokens.css?v=20261229-1" />
-  <link rel="stylesheet" href="./css/base.css?v=20261229-1" />
-  <link rel="stylesheet" href="./css/sections.css?v=20261229-1" />
-  <link rel="stylesheet" href="./css/services.css?v=20261229-1" />
-  <link rel="stylesheet" href="./css/accessibility.css?v=20261229-1" />
+  <link rel="stylesheet" href="./css/tokens.css?v=20261230-3" />
+  <link rel="stylesheet" href="./css/base.css?v=20261230-3" />
+  <link rel="stylesheet" href="./css/sections.css?v=20261230-3" />
+  <link rel="stylesheet" href="./css/services.css?v=20261230-3" />
+  <link rel="stylesheet" href="./css/accessibility.css?v=20261230-3" />
   <script>
     try {
       var savedTheme = localStorage.getItem('nt_site_theme');
       if (savedTheme) document.documentElement.setAttribute('data-site-theme', savedTheme);
-      var raw = sessionStorage.getItem('nt_card_transition');
-      var hasUrlIntro = /[?&]intro=services(&|$)/.test(window.location.search);
-      var parsed = raw ? JSON.parse(raw) : null;
-      var hasStorageIntro = parsed && parsed.target === 'services' && (Date.now() - parsed.ts) < 12000;
-      if (hasUrlIntro || hasStorageIntro) {
-        document.documentElement.classList.add('has-page-intro');
-      }
     } catch (e) {}
   </script>
 </head>
@@ -32,22 +25,7 @@
   <div id="site-nav-mount"></div>
 
   <main id="main-content">
-    <div id="page-intro-overlay" class="page-intro-overlay intro-roadmap" data-intro-page="services" aria-hidden="true">
-      <div class="page-intro-inner">
-        <span class="gg-badge" style="width:60px;height:60px;font-size:1.35rem;border-radius:16px;margin-bottom:16px" aria-hidden="true">NT</span>
-        <div class="intro-roadmap-eyebrow">Noventura Technologies &bull; NT</div>
-        <div class="intro-roadmap-title" data-i18n="navServices">Hizmetlerimiz</div>
-        <p class="intro-sub" data-i18n="svcHeroLead">Fikir aşamasından canlı yayına kadar temiz mimari, erişilebilir arayüzler ve sürdürülebilir mühendislik standartları.</p>
-      </div>
-      <div class="intro-scroll-cue" id="intro-scroll-cue">
-        <span data-i18n="introScrollCue">İncelemek için aşağı kaydırın</span>
-        <svg class="intro-scroll-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="m6 9 6 6 6-6"/>
-        </svg>
-      </div>
-    </div>
 
-    <div class="page-reveal-body">
       <section class="nt-svc-hero">
         <div class="container">
           <div class="nt-svc-hero-grid">
@@ -145,19 +123,18 @@
           </div>
         </div>
       </section>
-    </div>
   </main>
 
   <div id="site-footer-mount"></div>
 
-  <script src="./js/site-config.js?v=20261229-1"></script>
-  <script src="./js/i18n.js?v=20261229-1"></script>
-  <script src="./js/account.js?v=20261229-1"></script>
-  <script src="./js/search.js?v=20261229-1"></script>
-  <script src="./js/nav.js?v=20261229-1"></script>
-  <script src="./js/accessibility.js?v=20261229-1"></script>
-  <script src="./js/tech-scene3d.js?v=20261229-1"></script>
-  <script src="./js/services-explorer.js?v=20261229-1"></script>
-  <script src="./js/motion.js?v=20261229-1"></script>
+  <script src="./js/site-config.js?v=20261230-3"></script>
+  <script src="./js/i18n.js?v=20261230-3"></script>
+  <script src="./js/account.js?v=20261230-3"></script>
+  <script src="./js/search.js?v=20261230-3"></script>
+  <script src="./js/nav.js?v=20261230-3"></script>
+  <script src="./js/accessibility.js?v=20261230-3"></script>
+  <script src="./js/tech-scene3d.js?v=20261230-3"></script>
+  <script src="./js/services-explorer.js?v=20261230-3"></script>
+  <script src="./js/motion.js?v=20261230-3"></script>
 </body>
 </html>

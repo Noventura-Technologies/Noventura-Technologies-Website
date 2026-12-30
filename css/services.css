@@ -5,7 +5,7 @@
 .nt-svc-hero {
   position: relative;
   overflow: hidden;
-  padding: clamp(68px, 9vw, 114px) 0 clamp(48px, 6vw, 76px);
+  padding: clamp(86px, 10vw, 138px) 0 clamp(64px, 7vw, 96px);
   background: var(--bg-hero-grad);
   border-bottom: 1px solid var(--border-hairline);
 }
@@ -13,14 +13,14 @@
 .nt-svc-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: clamp(28px, 5vw, 60px);
+  gap: clamp(36px, 5.5vw, 68px);
   align-items: center;
 }
 
 .nt-svc-hero-stage {
   position: relative;
   width: 100%;
-  height: 300px;
+  height: 320px;
   pointer-events: none;
 }
 
@@ -34,8 +34,8 @@
 .nt-explorer-shell {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: 28px;
-  padding: 28px;
+  gap: 38px;
+  padding: clamp(24px, 3.8vw, 42px);
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-hairline);
@@ -47,19 +47,19 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 20px;
+  gap: 28px;
 }
 
 .nt-explorer-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
 }
 
 .nt-explorer-tab {
-  padding: 9px 15px;
+  padding: 10px 18px;
   border-radius: var(--radius-pill);
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-secondary);
   background-color: var(--bg-subtle);
@@ -79,7 +79,7 @@
 }
 
 .nt-explorer-detail {
-  padding: 22px;
+  padding: 28px;
   border-radius: var(--radius-md);
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-hairline);
@@ -87,43 +87,44 @@
 
 .nt-explorer-code {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: var(--accent);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-bottom: 8px;
-}
-
-.nt-explorer-title {
-  font-size: 1.32rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: var(--text-primary);
   margin-bottom: 10px;
 }
 
+.nt-explorer-title {
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.28;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
 .nt-explorer-desc {
-  font-size: 0.92rem;
-  line-height: 1.62;
+  font-size: 0.95rem;
+  line-height: 1.7;
   color: var(--text-secondary);
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 
 .nt-deliverables-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  gap: 14px;
 }
 
 .nt-deliverable-item {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
-  font-size: 0.84rem;
-  line-height: 1.45;
+  gap: 10px;
+  font-size: 0.87rem;
+  line-height: 1.55;
   color: var(--text-primary);
-  padding: 10px 12px;
+  padding: 13px 16px;
   border-radius: var(--radius-sm);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-hairline);
@@ -134,13 +135,13 @@
   height: 6px;
   border-radius: 50%;
   background-color: var(--accent);
-  margin-top: 6px;
+  margin-top: 7px;
   flex-shrink: 0;
 }
 
 .nt-explorer-visual {
   position: relative;
-  min-height: 330px;
+  min-height: 370px;
   border-radius: var(--radius-md);
   background: linear-gradient(160deg, #0A1822 0%, #0D232B 55%, #08121A 100%);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -148,7 +149,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 20px;
+  padding: 26px;
 }
 
 .nt-arch-canvas {
@@ -165,16 +166,16 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
 }
 
 .nt-arch-chip {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 5px 11px;
+  padding: 6px 13px;
   border-radius: var(--radius-pill);
   color: #E2F8F5;
   background-color: rgba(15, 118, 110, 0.28);
@@ -186,17 +187,17 @@
   z-index: 2;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
 }
 
 .nt-arch-layer-pill {
   font-family: var(--font-mono);
-  font-size: 0.71rem;
-  color: rgba(226, 240, 246, 0.88);
-  padding: 5px 10px;
-  border-radius: 8px;
-  background-color: rgba(7, 16, 24, 0.62);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.73rem;
+  color: rgba(226, 240, 246, 0.9);
+  padding: 6px 12px;
+  border-radius: 9px;
+  background-color: rgba(7, 16, 24, 0.64);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(8px);
 }
 
@@ -204,11 +205,11 @@
 .nt-process-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
 }
 
 .nt-process-step {
-  padding: 26px 22px;
+  padding: 34px 28px;
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-hairline);
@@ -218,39 +219,42 @@
 
 .nt-process-step:hover {
   transform: translateY(-4px);
-  border-color: var(--border-strong);
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--border-strong));
   box-shadow: var(--shadow-card);
 }
 
 .nt-process-num {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--accent);
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .nt-process-step h3 {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 650;
+  line-height: 1.32;
   color: var(--text-primary);
-  margin-bottom: 8px;
+  margin-bottom: 11px;
 }
 
 .nt-process-step p {
-  font-size: 0.88rem;
-  line-height: 1.58;
+  font-size: 0.92rem;
+  line-height: 1.68;
   color: var(--text-secondary);
 }
 
 @media (max-width: 960px) {
   .nt-svc-hero-grid,
-  .nt-explorer-shell { grid-template-columns: 1fr; }
-  .nt-process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nt-explorer-shell { grid-template-columns: 1fr; gap: 28px; }
+  .nt-process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 }
 
 @media (max-width: 640px) {
-  .nt-explorer-shell { padding: 18px; }
+  .nt-svc-hero { padding: 62px 0 48px; }
+  .nt-explorer-shell { padding: 22px; }
+  .nt-explorer-detail { padding: 22px; }
   .nt-deliverables-list,
   .nt-process-grid { grid-template-columns: 1fr; }
 }

@@ -659,7 +659,7 @@
               </button>
               <div class="drawer-acc-panel">
                 <div class="drawer-acc-inner">
-                  ${pageTheme ? `<p class="drawer-hint">${t('drawerGamePageLock')}</p>` : ''}
+                  
                   <div class="drawer-theme-grid">
                     ${cfg.siteThemes
                       .map(

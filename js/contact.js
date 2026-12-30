@@ -853,7 +853,7 @@
     // Platform toggle (Support form)
     document.querySelectorAll('[data-cs-platform]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        csPlatform = btn.getAttribute('data-cs-platform') || 'Android';
+        csPlatform = btn.getAttribute('data-cs-platform') || 'Web';
         document.querySelectorAll('[data-cs-platform]').forEach((b) => {
           const m = b.getAttribute('data-cs-platform') === csPlatform;
           b.classList.toggle('active', m);

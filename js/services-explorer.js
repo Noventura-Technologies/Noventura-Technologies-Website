@@ -90,7 +90,17 @@
   shell.querySelectorAll('[data-exp-domain]').forEach((btn) => {
     btn.addEventListener('click', () => {
       active = btn.getAttribute('data-exp-domain') || 'web';
+      window.addEventListener('hashchange', () => {
+    const id = (window.location.hash || '').replace('#', '');
+    if (DOMAINS[id]) {
+      active = id;
       syncUI();
+      const target = document.getElementById('mimari-inceleyici');
+      if (target && window.GAMMA_SCROLL) window.GAMMA_SCROLL.scrollTo(target, 600);
+    }
+  });
+
+  syncUI();
       if (window.GAMMA_A11Y?.caption) {
         window.GAMMA_A11Y.caption(t(DOMAINS[active].titleKey), 'Noventura Technologies');
       }
