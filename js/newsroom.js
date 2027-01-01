@@ -229,7 +229,7 @@
 
           <div class="news-hero-stage" style="--slide-accent:${item.accent || '#2DD4BF'}">
             ${hitTagOpen}
-              <img class="promo-bg-img" src="${bgImg}" alt="" aria-hidden="true" />
+              <img class="promo-bg-img" src="${bgImg}" alt="${String(t(item.titleKey) || 'Noventura Technologies duyuru görseli').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}" />
               <canvas class="ad-live-canvas" aria-hidden="true"></canvas>
               <div class="promo-bg-scrim" aria-hidden="true"></div>
               <div class="news-hero-inner container">

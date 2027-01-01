@@ -116,7 +116,9 @@
       return `<svg width="${Math.round(sz * 0.65)}" height="${Math.round(sz * 0.65)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg>`;
     }
     if (acc.avatarDataUrl) {
-      return `<img src="${acc.avatarDataUrl}" alt="${acc.name}" class="acc-avatar-img" style="width:${sz}px;height:${sz}px" />`;
+      const safeName = String(acc.name || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;').trim();
+      const altText = safeName ? `${safeName} profil fotoğrafı` : 'Kullanıcı profil fotoğrafı';
+      return `<img src="${acc.avatarDataUrl}" alt="${altText}" class="acc-avatar-img" style="width:${sz}px;height:${sz}px" />`;
     }
     const preset = AVATAR_PRESETS.find((p) => p.id === acc.avatarPreset) || AVATAR_PRESETS[0];
     return `<span class="acc-avatar-badge" style="width:${sz}px;height:${sz}px;background:${preset.bg};color:${preset.color};font-size:${Math.round(sz * 0.4)}px">${getInitials(acc.name)}</span>`;

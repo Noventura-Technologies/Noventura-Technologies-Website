@@ -2,7 +2,7 @@
 
 **Noventura Technologies (NT)** kurumsal ve hizmet odaklı resmi web sitesi deposudur.
 
-- **Canlı Site (GitHub Pages):** https://noventura-technologies.github.io/Noventura-Technologies-Website/
+- **Canlı Site (GitHub Pages):** https://noventura-technologies.github.io/Noventura-Technologies/
 - **İletişim:** noventuratechnologies@googlegroups.com
 
 ## Özellikler

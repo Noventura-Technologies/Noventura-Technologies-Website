@@ -356,7 +356,7 @@
     }
     box.classList.remove('is-hidden');
     box.innerHTML = `
-      <img src="${fbState.bugImage.dataUrl}" alt="${escHtml(fbState.bugImage.name)}" class="chat-attach-thumb" id="fb-bug-thumb-zoom" />
+      <img src="${fbState.bugImage.dataUrl}" alt="${escHtml(fbState.bugImage.name || 'Hata bildirimi ekran görüntüsü')}" class="chat-attach-thumb" id="fb-bug-thumb-zoom" />
       <div class="chat-attach-info">
         <div class="chat-attach-name">${escHtml(fbState.bugImage.name)}</div>
         <div class="chat-attach-hint">${t('fbImgReadyHint')}</div>
@@ -486,7 +486,7 @@
           ${
             item.image
               ? `<div class="chat-attach-preview">
-                  <img src="${item.image.dataUrl}" alt="${escHtml(item.image.name)}" class="chat-attach-thumb" data-topic-zoom="${escHtml(item.id)}" />
+                  <img src="${item.image.dataUrl}" alt="${escHtml(item.image.name || `${item.label} öneri görseli`)}" class="chat-attach-thumb" data-topic-zoom="${escHtml(item.id)}" />
                   <div class="chat-attach-info">
                     <div class="chat-attach-name">${escHtml(item.image.name)}</div>
                     <div class="chat-attach-hint">${escHtml(t('fbImgReadyHint'))}</div>
