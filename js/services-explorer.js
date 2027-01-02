@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Interactive Architecture & Services Explorer
+   Noventura Technologies — Interactive Architecture & Services Explorer
    ========================================================================== */
 
 (function () {

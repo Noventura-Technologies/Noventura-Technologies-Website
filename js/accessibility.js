@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Erişilebilirlik Merkezi (Accessibility Engine)
+   Noventura Technologies — Erişilebilirlik Merkezi (Accessibility Engine)
    Covers Vision, Color Vision Deficiency (CVD), Motor/Mobility & Hearing.
    Persists across all pages in localStorage ('nt_a11y_v1').
    Shortcut: Alt + A

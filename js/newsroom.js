@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Etkileşimli Haberler & Bilgilendirme Merkezi
+   Noventura Technologies — Etkileşimli Haberler & Bilgilendirme Merkezi
    Reklamsız, 60fps Hareketli Panoramik Sahne, Kategori Filtreleri & 5 Kartlı Akış
    ========================================================================== */
 

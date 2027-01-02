@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Frameless 3D Architectural Glass Sculpture
+   Noventura Technologies — Frameless 3D Architectural Glass Sculpture
    Scroll-Reactive Layered Frosted Slabs & Orbital Precision Rings
    ========================================================================== */
 

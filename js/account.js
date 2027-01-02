@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Demo Hesap, Profil Resmi, Şifre, Hesap Silme & Bildirim Tercihleri
+   Noventura Technologies — Demo Hesap, Profil Resmi, Şifre, Hesap Silme & Bildirim Tercihleri
    (Tamamen tarayıcı içi yerel demo hesap — sunucuya veri göndermez)
    ========================================================================== */
 

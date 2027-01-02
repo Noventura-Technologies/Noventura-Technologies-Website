@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Site İçi Anlık Arama (Spotlight Tarzı)
+   Noventura Technologies — Site İçi Anlık Arama (Spotlight Tarzı)
    ========================================================================== */
 
 (function () {

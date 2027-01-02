@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — 11 Dil Çeviri Motoru (Kurumsal & Reklamsız)
+   Noventura Technologies — 11 Dil Çeviri Motoru (Kurumsal & Reklamsız)
    ========================================================================== */
 
 (function () {
@@ -35,7 +35,7 @@
     searchHint: 'ESC ile kapat',
     accDemoBadge: 'Demo Hesap • Yerel Tarayıcı Kaydı',
     accSignInTitle: 'Hesap Aç veya Giriş Yap',
-    accSignInDesc: 'Noventura Technologies (NT) sürüm ve hizmet bildirimlerini almak için hızlıca demo hesap oluşturabilirsin. Veriler yalnızca tarayıcında saklanır.',
+    accSignInDesc: 'Noventura Technologies sürüm ve hizmet bildirimlerini almak için hızlıca demo hesap oluşturabilirsin. Veriler yalnızca tarayıcında saklanır.',
     accTabRegister: 'Hesap Oluştur',
     accTabLogin: 'Giriş Yap',
     accDisplayName: 'Site İçi Ad',
@@ -81,7 +81,7 @@
     toastSignedOut: 'Hesaptan çıkış yapıldı.',
     toastDeleted: 'Demo hesap kalıcı olarak silindi.',
     toastNotifSaved: 'Bildirim tercihleri güncellendi.',
-    toastNotifSent: 'Noventura Technologies (NT): Noventura Technologies Beta indirmeye hazır!',
+    toastNotifSent: 'Noventura Technologies: Noventura Technologies Beta indirmeye hazır!',
     a11yLabel: 'Erişilebilirlik',
     a11yTitle: 'Erişilebilirlik Merkezi',
     a11ySkipContent: 'Ana içeriğe atla',
@@ -264,7 +264,7 @@
     navSearchLabel: 'Site içi arama',
 
     // Dropdown notes
-    ddHomeNoteDesc: 'Noventura Technologies (NT) mühendislik hizmetlerine, canlı mimari inceleyiciye ve destek kanallarına reklamsız tek noktadan ulaşın.',
+    ddHomeNoteDesc: 'Noventura Technologies mühendislik hizmetlerine, canlı mimari inceleyiciye ve destek kanallarına reklamsız tek noktadan ulaşın.',
     ddServicesNoteTitle: 'Uçtan Uca Teknoloji',
     ddServicesNoteDesc: 'Web platformları, mobil sistemler, özel yazılım mimarisi ve erişilebilirlik odaklı arayüz mühendisliği.',
     ddAboutNoteTitle: 'Şeffaf & Yalın Yapı',
@@ -280,7 +280,7 @@
     nsSubSite: 'Site & Platform Geliştirmeleri',
     nsSubSiteDesc: 'Noventura Technologies web sitesi için planlanan yeni araçlar, dokümantasyon ve arayüz yenilikleri.',
     nsSubCompany: 'Şirket Geleceği',
-    nsSubCompanyDesc: 'Noventura Technologies (NT) uzun vadeli kurumsal vizyonu ve yeni teknoloji alanları.',
+    nsSubCompanyDesc: 'Noventura Technologies uzun vadeli kurumsal vizyonu ve yeni teknoloji alanları.',
     nsFilterAll: 'Tümü',
 
     // Settings Drawer & 8 Executive Themes
@@ -411,7 +411,7 @@
     ntNewsA11yDesc: 'Görme, işitme, motor erişimi ve renk körlüğü profilleriyle site deneyimini anında kendinize göre uyarlayın.',
     ntNewsRoadmapTag: 'Yol Haritası',
     ntNewsRoadmapShort: 'Sıradaki Adımlarımız',
-    ntNewsRoadmapTitle: 'Noventura Technologies (NT): Sıradaki Adımlarımız',
+    ntNewsRoadmapTitle: 'Noventura Technologies: Sıradaki Adımlarımız',
     ntNewsRoadmapDesc: 'Hizmet güncellemeleri, site geliştirmeleri ve şirketin uzun vadeli teknoloji hedeflerini takip edin.',
 
     // Engineering Pillars (Home)
@@ -430,7 +430,7 @@
     upcomingDesc: 'Noventura Technologies için planlanan hizmet genişlemeleri, web sitesi yenilikleri ve kurumsal teknoloji adımlarını ayrıntılı inceleyin.',
     roadmapEyebrow: 'Sıradaki Adımlarımız',
     roadmapTitle: 'Hizmet, platform ve şirket yol haritamız.',
-    roadmapLead: 'Noventura Technologies (NT) için planlanan hizmet güncellemeleri, site geliştirmeleri ve kurumsal hedefleri başlıklar hâlinde inceleyin.',
+    roadmapLead: 'Noventura Technologies için planlanan hizmet güncellemeleri, site geliştirmeleri ve kurumsal hedefleri başlıklar hâlinde inceleyin.',
     rmUpd1Title: 'Genişletilmiş Hizmet Portföyü',
     rmUpd1Desc: 'Web, mobil ve özel yazılım alanlarında yeni modüler çözüm şablonları ve teknik vaka incelemeleri eklenecek.',
     rmUpd2Title: 'Performans & Güvenlik Standartları',
@@ -439,14 +439,14 @@
     rmSite1Desc: 'İletişim ve Talepler Merkezi için gerçek zamanlı e-posta bildirim entegrasyonu ve dokümantasyon kütüphanesi.',
     rmSite2Title: 'Kişiselleştirme & Erişilebilirlik Genişlemesi',
     rmSite2Desc: 'Yeni kurumsal temalar, 11 dilde tam içerik kapsamı ve ek erişilebilirlik kısayolları.',
-    rmFirm1Title: 'Noventura Technologies (NT) Altyapısı',
+    rmFirm1Title: 'Noventura Technologies Altyapısı',
     rmFirm1Desc: 'Bağımsız projeler, yeni iş birlikleri ve uzun vadeli teknoloji yatırımları için ölçeklenebilir kurumsal yapı.',
     rmFirm2Title: 'Açık Teknik Dokümantasyon',
     rmFirm2Desc: 'Geliştiriciler ve iş ortakları için sade, erişilebilir rehberler ve şeffaf sürüm notları.',
 
     // About Page
     aboutEyebrow: 'Hakkımızda',
-    aboutTitle: 'Noventura Technologies (NT).',
+    aboutTitle: 'Noventura Technologies.',
     aboutLead: 'Temiz mühendislik, modern yazılım mimarisi ve reklamsız kullanıcı deneyimi odağıyla kurulan teknoloji girişimi.',
     aboutEmptyTitle: 'Kurumsal Bilgi Alanı',
     aboutEmptyDesc: 'Doğrulanmamış veya yapay bilgi kullanmamak adına bu alan sade tutulmuştur. Resmi şirket metinleri ve yeni proje duyuruları hazır oldukça buraya eklenecektir.',
@@ -544,12 +544,13 @@
     accNotifUpdatesDesc: 'Platform ve arayüz iyileştirmelerinden haberdar ol.',
     accNotifRoadmap: 'Yol Haritası Duyuruları',
     accNotifRoadmapDesc: 'Sıradaki adımlarımız güncellendiğinde bilgi al.',
-    accSignInDesc: 'Noventura Technologies (NT) site ve hizmet bildirimlerini almak için hızlıca yerel hesap oluşturabilirsiniz.',
-    toastNotifSent: 'Noventura Technologies (NT): Bildirimleriniz aktif!',
+    accSignInDesc: 'Noventura Technologies site ve hizmet bildirimlerini almak için hızlıca yerel hesap oluşturabilirsiniz.',
+    toastNotifSent: 'Noventura Technologies: Bildirimleriniz aktif!',
 
     // Footer & Intro
     introScrollCue: 'İncelemek için aşağı kaydırın',
-    footerDesc: 'Noventura Technologies (NT) — Reklamsız, yalın ve yüksek kaliteli yazılım & teknoloji çözümleri.',
+    footerDesc: 'Noventura Technologies — Reklamsız, yalın ve yüksek kaliteli yazılım & teknoloji çözümleri.',
+    footerGameStudioLabel: 'Oyun Stüdyomuz',
     footerRights: 'Tüm hakları saklıdır.',
     footerContactLabel: 'İletişim:',
 
@@ -592,7 +593,7 @@
     searchHint: 'Press ESC to close',
     accDemoBadge: 'Demo Account • Local Browser Storage',
     accSignInTitle: 'Create Account or Sign In',
-    accSignInDesc: 'Create a demo account for Noventura Technologies (NT) release alerts. Everything stays locally in your browser.',
+    accSignInDesc: 'Create a demo account for Noventura Technologies release alerts. Everything stays locally in your browser.',
     accTabRegister: 'Create Account',
     accTabLogin: 'Sign In',
     accDisplayName: 'Display Name',
@@ -638,7 +639,7 @@
     toastSignedOut: 'Signed out.',
     toastDeleted: 'Demo account permanently deleted.',
     toastNotifSaved: 'Notification preferences updated.',
-    toastNotifSent: 'Noventura Technologies (NT): Noventura Technologies Beta is ready to download!',
+    toastNotifSent: 'Noventura Technologies: Noventura Technologies Beta is ready to download!',
     a11yLabel: 'Accessibility',
     a11yTitle: 'Accessibility Center',
     a11ySkipContent: 'Skip to main content',
@@ -820,7 +821,7 @@
     navAccount: 'Account',
     navSearchLabel: 'Search website',
 
-    ddHomeNoteDesc: 'Access Noventura Technologies (NT) engineering services, architecture explorer, and support channels in one ad-free hub.',
+    ddHomeNoteDesc: 'Access Noventura Technologies engineering services, architecture explorer, and support channels in one ad-free hub.',
     ddServicesNoteTitle: 'End-to-End Engineering',
     ddServicesNoteDesc: 'Web platforms, mobile systems, custom software architecture, and inclusive UX engineering.',
     ddAboutNoteTitle: 'Transparent & Focused',
@@ -835,7 +836,7 @@
     nsSubSite: 'Site & Platform Updates',
     nsSubSiteDesc: 'Planned tools, documentation, and interface enhancements for the Noventura Technologies website.',
     nsSubCompany: 'Company Future',
-    nsSubCompanyDesc: 'Long-term corporate vision and upcoming technology directions for Noventura Technologies (NT).',
+    nsSubCompanyDesc: 'Long-term corporate vision and upcoming technology directions for Noventura Technologies.',
     nsFilterAll: 'All',
 
     drawerTitle: 'Appearance & Settings',
@@ -960,7 +961,7 @@
     ntNewsA11yDesc: 'Tailor contrast, color-blindness profiles, motor targets, and visual captions instantly.',
     ntNewsRoadmapTag: 'Roadmap',
     ntNewsRoadmapShort: 'Our Next Steps',
-    ntNewsRoadmapTitle: 'Noventura Technologies (NT): Next Steps',
+    ntNewsRoadmapTitle: 'Noventura Technologies: Next Steps',
     ntNewsRoadmapDesc: 'Follow upcoming service expansions, website enhancements, and long-term engineering plans.',
 
     pillarsEyebrow: 'Engineering Approach',
@@ -977,7 +978,7 @@
     upcomingDesc: 'Explore planned service expansions, website upgrades, and long-term goals for Noventura Technologies.',
     roadmapEyebrow: 'Next Steps',
     roadmapTitle: 'Service, platform & company roadmap.',
-    roadmapLead: 'Explore planned updates for Noventura Technologies (NT) across services, website features, and company growth.',
+    roadmapLead: 'Explore planned updates for Noventura Technologies across services, website features, and company growth.',
     rmUpd1Title: 'Expanded Service Capabilities',
     rmUpd1Desc: 'Additional modular solution blueprints and technical documentation across web, mobile, and systems.',
     rmUpd2Title: 'Performance & Security Standards',
@@ -986,13 +987,13 @@
     rmSite1Desc: 'Live email integration for support tickets and an expanded knowledge base.',
     rmSite2Title: 'Customization & Accessibility Expansion',
     rmSite2Desc: 'Additional executive themes, expanded 11-language coverage, and accessibility shortcuts.',
-    rmFirm1Title: 'Noventura Technologies (NT) Foundation',
+    rmFirm1Title: 'Noventura Technologies Foundation',
     rmFirm1Desc: 'Scalable structure supporting independent projects, partnerships, and long-term R&D.',
     rmFirm2Title: 'Open Technical Guides',
     rmFirm2Desc: 'Clear, accessible engineering guides and transparent release notes.',
 
     aboutEyebrow: 'About',
-    aboutTitle: 'Noventura Technologies (NT).',
+    aboutTitle: 'Noventura Technologies.',
     aboutLead: 'A technology studio focused on clean engineering, modern software architecture, and ad-free user experiences.',
     aboutEmptyTitle: 'Company Profile',
     aboutEmptyDesc: 'To avoid placeholder fiction, this area stays intentionally concise until official company publications are added.',
@@ -1087,11 +1088,12 @@
     accNotifUpdatesDesc: 'Stay updated on platform and interface improvements.',
     accNotifRoadmap: 'Roadmap Announcements',
     accNotifRoadmapDesc: 'Get notified when Next Steps milestones update.',
-    accSignInDesc: 'Create a local account to receive Noventura Technologies (NT) site and service updates.',
-    toastNotifSent: 'Noventura Technologies (NT): Notifications are active!',
+    accSignInDesc: 'Create a local account to receive Noventura Technologies site and service updates.',
+    toastNotifSent: 'Noventura Technologies: Notifications are active!',
 
     introScrollCue: 'Scroll down to explore',
-    footerDesc: 'Noventura Technologies (NT) — Ad-free, clean, high-craft software & technology solutions.',
+    footerDesc: 'Noventura Technologies — Ad-free, clean, high-craft software & technology solutions.',
+    footerGameStudioLabel: 'Our Game Studio',
     footerRights: 'All rights reserved.',
     footerContactLabel: 'Contact:',
 
@@ -1132,6 +1134,12 @@
 
   function safeGetLang() {
     try {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = (params.get('lang') || '').toLowerCase().trim();
+      if (qLang && DICTS[qLang]) {
+        localStorage.setItem(LANG_KEY, qLang);
+        return qLang;
+      }
       const saved = localStorage.getItem(LANG_KEY);
       if (saved && DICTS[saved]) return saved;
     } catch { /* ignore */ }

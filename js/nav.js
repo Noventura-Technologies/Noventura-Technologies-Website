@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Apple Frosted Navbar, Hover Mega-Dropdowns,
+   Noventura Technologies — Apple Frosted Navbar, Hover Mega-Dropdowns,
    Dedicated Top-Bar 11-Language Popover & Compact Collapsible Settings Drawer
    Top Navigation Tabs:
      Anasayfa | Hizmetlerimiz | Hakkımızda | Yardım | İletişim | Sıradaki Adımlarımız
@@ -462,7 +462,7 @@
               </div>
               <div>
                 <div class="dd-note-box">
-                  <div class="dd-note-title">${cfg.studioName} (${cfg.studioShort})</div>
+                  <div class="dd-note-title">${cfg.studioName}</div>
                   <div class="dd-note-text">${t('ddHomeNoteDesc')}</div>
                 </div>
               </div>
@@ -585,7 +585,7 @@
                 </a>
               </div>
               <div>
-                <div class="dd-col-label">${cfg.studioName} (${cfg.studioShort})</div>
+                <div class="dd-col-label">${cfg.studioName}</div>
                 <a href="${resolvePath('roadmap.html#sirket-gelecegi')}" class="dd-roadmap-card" id="dd-ns-company">
                   <div class="dd-note-title">${t('nsSubCompany')} &rarr;</div>
                   <div class="dd-note-text">${t('nsSubCompanyDesc')}</div>
@@ -741,6 +741,15 @@
                   <span>${cfg.studioName}</span>
                 </a>
                 <p class="footer-brand-desc">${t('footerDesc')}</p>
+                <div class="footer-sister-block">
+                  <div class="footer-sister-label">${t('footerGameStudioLabel')}</div>
+                  <a
+                    href="https://noventura-technologies.github.io/Noventura-Games/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="footer-sister-link"
+                  >Noventura Games</a>
+                </div>
               </div>
               <div>
                 <div class="footer-col-title">${t('navServices')}</div>
@@ -769,7 +778,7 @@
               </div>
             </div>
             <div class="footer-bottom">
-              <span>&copy; ${cfg.year} ${cfg.studioName} (${cfg.studioShort}). ${t('footerRights')}</span>
+              <span>&copy; ${cfg.year} ${cfg.studioName}. ${t('footerRights')}</span>
               <span>${t('footerContactLabel')} <a href="mailto:${cfg.contacts.general.email}" style="color:inherit;text-decoration:underline">${cfg.contacts.general.email}</a></span>
             </div>
           </div>

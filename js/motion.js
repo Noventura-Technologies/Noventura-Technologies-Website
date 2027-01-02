@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Calm Motion, Smooth Scroll, Reveals,
+   Noventura Technologies — Calm Motion, Smooth Scroll, Reveals,
    FAQ Accordions, Copy-to-Clipboard & Toasts (Zero Full-Screen Portal Gimmicks)
    ========================================================================== */
 

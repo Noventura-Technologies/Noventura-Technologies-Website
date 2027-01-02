@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — Merkezi Site, Hizmet, Tema ve Haberler Yapılandırması
+   Noventura Technologies — Merkezi Site, Hizmet, Tema ve Haberler Yapılandırması
    ========================================================================== */
 
 window.GAMMA_CONFIG = {

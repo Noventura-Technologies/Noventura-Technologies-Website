@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Noventura Technologies (NT) — İletişim Merkezi, Hata (200kr) & Çoklu Konu Öneri (100kr),
+   Noventura Technologies — İletişim Merkezi, Hata (200kr) & Çoklu Konu Öneri (100kr),
    Görsel Ekleme, Destek & Talepler Kayıt/Yanıt Takibi
    ========================================================================== */
 
